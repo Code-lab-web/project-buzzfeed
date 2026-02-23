@@ -15,3 +15,10 @@ yarn-error.log*
 package-lock.json
 # Local Netlify folder
 .netlify
+
+# Database
+*.db
+sessions.db
+
+# Node
+node_modules/
